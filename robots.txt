@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://laservue-lasik-eye-surgery-how-to-choose.onrender.com/sitemap.xml
